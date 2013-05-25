@@ -1,1 +1,1 @@
-Welcome to the PhoneDiversity wiki!
+Welcome to the DiversityMobile wiki!
