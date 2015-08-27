@@ -1,15 +1,15 @@
 Before shipping a new version, this procedure should be followed to make sure there are no obvious issues with core functionality. This is intended as a step by step guide to ensure nothing major is left out during testing.
 
-# Setup
+### Setup
 * Use the "Test" Repository and "IBFTestcoll" Project
 
-# Refresh Vocabulary
+### Refresh Vocabulary
 * Settings->get vocabulary
 
-# Taxon Lists
+### Taxon Lists
 * Download Private and Public lists
 
-# Data Entry
+### Data Entry
 * Series "YYYY/MM/DD ES" 
   - Event "YYYY/MM/DD EV"
     + Specimen "YYYY/MM/DD SP"
